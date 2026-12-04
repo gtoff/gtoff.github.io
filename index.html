@@ -46,6 +46,8 @@ h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:8px 0 16px;letter-spaci
 .heroes figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
 .heroes img,.heroes video{display:block;width:100%;height:100%;max-height:440px;object-fit:cover}
 @media (max-width:720px){.heroes{grid-template-columns:1fr}}
+.facts .big b{font-size:clamp(34px,5vw,44px);color:var(--accent)}
+.facts .big{align-self:flex-end}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px}
 .facts div{font-size:14px;color:var(--muted)}
 .facts b{display:block;font-size:24px;color:var(--ink);line-height:1.15}
@@ -123,6 +125,12 @@ footer{padding:32px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
   <div class="kicker">Personal page</div>
   <h1>Giovanni Toffetti</h1>
   <p class="lead">A showcase of my recent professional work.</p>
+  <div class="facts" style="margin:4px 0 22px">
+    <div class="big"><b>10+ years</b>of successful applied robotics at InIT, since 2016</div>
+    <div><b>Innosuisse &amp; EU</b>funded applied projects</div>
+    <div><b>ICRA · IROS</b>papers and workshops</div>
+    <div><b>1 + 8 + 4</b>mobile manipulator, TurtleBots, arm stations</div>
+  </div>
   <p>I currently lead the <b>Distributed Systems for Robotics</b> research initiative at the
   <a href="https://www.zhaw.ch/en/engineering/institutes-centres/init/distributed-systems/" target="_blank" rel="noopener">Distributed Systems Group @ InIT</a> (DSY).</p>
   <p>Building primarily on the ROS middleware, we address the development of autonomous robot applications catering for
@@ -148,18 +156,12 @@ footer{padding:32px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
 <header>
   <div class="kicker">ZHAW School of Engineering · InIT · Distributed Systems Group</div>
   <h2 class="h1">Distributed Systems for Robotics</h2>
-  <p class="lead">We build the software that makes robots useful outside the lab: navigation, perception, manipulation
+  <p class="lead">For more than ten years we have been building the software that makes robots useful outside the lab: navigation, perception, manipulation
   and AI agents on ROS&nbsp;2, backed by cloud, edge and fleet infrastructure. We do it in applied projects with Swiss
   and European partners, and we teach it to the next generation of robotics engineers.</p>
   <div class="heroes">
     <figure><img src="media/fleet_summit_tb3.jpg" alt="The Summit XL mobile manipulator with its UR5 arm in the lab"></figure>
     <figure><video src="media/planner_runs.mp4" poster="media/planner_runs.jpg" autoplay muted loop playsinline style="object-position:center 30%"></video></figure>
-  </div>
-  <div class="facts">
-    <div><b>10+ years</b>of robotics at InIT, since 2016</div>
-    <div><b>Innosuisse &amp; EU</b>funded applied projects</div>
-    <div><b>ICRA · IROS</b>papers and workshops</div>
-    <div><b>1 + 8 + 4</b>mobile manipulator, TurtleBots, arm stations</div>
   </div>
 </header>
 
