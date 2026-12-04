@@ -126,7 +126,7 @@ footer{padding:32px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
   <h1>Giovanni Toffetti</h1>
   <p class="lead">A showcase of my recent professional work.</p>
   <div class="facts" style="margin:4px 0 22px">
-    <div class="big"><b>10+ years</b>of successful applied robotics at InIT, since 2016</div>
+    <div class="big"><b>10+ years</b>of successful applied robotics at InIT, since 2015</div>
     <div><b>Innosuisse &amp; EU</b>funded applied projects</div>
     <div><b>ICRA · IROS</b>papers and workshops</div>
     <div><b>1 + 8 + 4</b>mobile manipulator, TurtleBots, arm stations</div>
@@ -195,24 +195,24 @@ footer{padding:32px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
     <div class="card">
       <div class="media"><img src="media/qwen_pick_place.jpg" alt="Summit XL picking a cube, with the agent log"></div>
       <div class="pad"><span class="when">Ongoing</span><h3>Agentic robots: where should the reasoning live?</h3>
-        <p>Three ways to place an LLM's reasoning over the same 60 MCP tools (Nav2, MoveIt&nbsp;2, perception, ROS): one agent with all tools, an orchestrator with sub-agents, or deterministic skills the LLM only plans with. Compared in simulation, now running on the real Summit XL.</p>
+        <p>Three ways to place an LLM's reasoning over the same 60 MCP tools (Nav2, MoveIt&nbsp;2, perception, ROS): one agent with all tools, an orchestrator with sub-agents, or deterministic skills the LLM only plans with. Started in the Hasler-funded SHIELD project and compared in simulation; now running on the real Summit XL.</p>
         <p>Finding so far: architecture matters more than model size. The same open model (Qwen3.6-27B) finishes at most 5&nbsp;% of sub-tasks as a multi-agent system, but 52–70&nbsp;% with skills. Token cost across the three architectures is roughly 1&nbsp;:&nbsp;16&nbsp;:&nbsp;47.</p>
         <div class="tags"><span>LLM agents</span><span>MCP</span><span>sim to real</span></div></div>
     </div>
     <div class="card">
-      <div class="media contain"><img src="media/nephele.png" alt="NEPHELE architecture diagram"></div>
+      <div class="media"><img src="media/nephele_uc1_scenario.jpg" alt="NEPHELE search-and-rescue scenario: a drone, ground robots and sensors linked to an edge server at the operations base"></div>
       <div class="pad"><span class="when past">2022–2025</span><h3>NEPHELE (EU Horizon Europe)</h3>
         <p>A lightweight software stack for managing IoT, edge and cloud computing. Our use case: search and rescue, coordinating robots and emergency responders as a system of systems.</p>
         <div class="tags"><span>Horizon Europe</span><span>edge-cloud</span><span>search and rescue</span></div></div>
     </div>
     <div class="card">
-      <div class="media contain"><img src="media/coverage_f2c.png" alt="Coverage path plan generated with Fields2Cover"></div>
+      <div class="media"><img src="media/solar_roof.jpg" alt="Solar panels on a green roof with grass and flowers growing between the rows"></div>
       <div class="pad"><span class="when past">2023–2025</span><h3>Green solar roof plant-cutting robot</h3>
         <p>With the ZHAW Institute of Mechatronic Systems (IMS). 3D SLAM and navigation with custom Nav2 behavior trees, coverage planning with Fields2Cover, roof-life detection, cloud fleet management and teleoperation.</p>
         <div class="tags"><span>with IMS</span><span>Nav2</span><span>coverage</span></div></div>
     </div>
     <div class="card">
-      <div class="media"><img src="media/milking_teats.jpg" alt="Teat pose estimation from RGB-D segmentation"></div>
+      <div class="media"><video src="media/milking_attach.mp4" poster="media/milking_attach.jpg" autoplay muted loop playsinline aria-label="The robot attaching the milking cups to a cow in the barn"></video></div>
       <div class="pad"><span class="when past">2019–2021</span><h3>Milking robot</h3>
         <p>An Innosuisse collaboration with ZHAW IMS combining AI, computer vision and robotics: teat pose estimation via RGB-D segmentation. Presented at an ICRA 2021 workshop.</p>
         <div class="tags"><span>Innosuisse</span><span>RGB-D</span><span>agri-food</span></div></div>
@@ -230,9 +230,11 @@ footer{padding:32px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
         <div class="tags"><span>agri-food</span><span>perception</span></div></div>
     </div>
     <div class="card">
-      <div class="pad"><span class="when past">Completed</span><h3>SHIELD</h3>
-        <p>Supervised human-interactive embodied learning and development.</p>
-        <div class="tags"><span>embodied learning</span><span>human interaction</span></div></div>
+      <div class="media"><img src="media/sim_multi_agent.jpg" alt="The Summit XL in our Gazebo household simulation, next to the agent's log" loading="lazy"></div>
+      <div class="pad"><span class="when past">2025–2026</span><h3>SHIELD (Hasler Foundation)</h3>
+        <p>Supervised human-interactive embodied learning and development: safer, more successful LLM-driven robots for long household tasks that cross rooms and pick and place objects.</p>
+        <p>We exposed the Summit XL as 60 MCP tools, compared three agent architectures in simulation, and released MCP servers for MoveIt&nbsp;2, perception and ROS bags as open source. The real-robot work continues in a follow-up project.</p>
+        <div class="tags"><span>Hasler Foundation</span><span>LLM agents</span><span>MCP</span></div></div>
     </div>
   </div>
 </section>
